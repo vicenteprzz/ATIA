@@ -7646,6 +7646,1098 @@
     schema:sameAs wd:Q11466 ;
     schema:value 4.8 .
 
+<https://example.org/observation/ESP-2019-07-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2019-07" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 0.8 .
+
+<https://example.org/observation/ESP-2019-07-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2019-07" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 26.8 .
+
+<https://example.org/observation/ESP-2019-08-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2019-08" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 18.8 .
+
+<https://example.org/observation/ESP-2019-08-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2019-08" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 26.5 .
+
+<https://example.org/observation/ESP-2019-09-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2019-09" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 107.3 .
+
+<https://example.org/observation/ESP-2019-09-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2019-09" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 23.7 .
+
+<https://example.org/observation/ESP-2019-10-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2019-10" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 43.4 .
+
+<https://example.org/observation/ESP-2019-10-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2019-10" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 20.3 .
+
+<https://example.org/observation/ESP-2019-11-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2019-11" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 21.1 .
+
+<https://example.org/observation/ESP-2019-11-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2019-11" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 15.5 .
+
+<https://example.org/observation/ESP-2019-12-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2019-12" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 48.8 .
+
+<https://example.org/observation/ESP-2019-12-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2019-12" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 13.7 .
+
+<https://example.org/observation/ESP-2020-01-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2020-01" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 103.1 .
+
+<https://example.org/observation/ESP-2020-01-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2020-01" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 11.6 .
+
+<https://example.org/observation/ESP-2020-02-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2020-02" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 2.1 .
+
+<https://example.org/observation/ESP-2020-02-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2020-02" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 14.2 .
+
+<https://example.org/observation/ESP-2020-03-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2020-03" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 103.0 .
+
+<https://example.org/observation/ESP-2020-03-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2020-03" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 15.0 .
+
+<https://example.org/observation/ESP-2020-04-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2020-04" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 37.7 .
+
+<https://example.org/observation/ESP-2020-04-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2020-04" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 16.3 .
+
+<https://example.org/observation/ESP-2020-05-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2020-05" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 26.5 .
+
+<https://example.org/observation/ESP-2020-05-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2020-05" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 20.9 .
+
+<https://example.org/observation/ESP-2020-06-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2020-06" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 16.7 .
+
+<https://example.org/observation/ESP-2020-06-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2020-06" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 23.2 .
+
+<https://example.org/observation/ESP-2020-07-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2020-07" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 1.9 .
+
+<https://example.org/observation/ESP-2020-07-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2020-07" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 26.4 .
+
+<https://example.org/observation/ESP-2020-08-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2020-08" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 5.8 .
+
+<https://example.org/observation/ESP-2020-08-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2020-08" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 26.9 .
+
+<https://example.org/observation/ESP-2020-09-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2020-09" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 10.0 .
+
+<https://example.org/observation/ESP-2020-09-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2020-09" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 24.2 .
+
+<https://example.org/observation/ESP-2020-10-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2020-10" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 9.3 .
+
+<https://example.org/observation/ESP-2020-10-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2020-10" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 19.3 .
+
+<https://example.org/observation/ESP-2020-11-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2020-11" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 39.3 .
+
+<https://example.org/observation/ESP-2020-11-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2020-11" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 16.4 .
+
+<https://example.org/observation/ESP-2020-12-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2020-12" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 14.4 .
+
+<https://example.org/observation/ESP-2020-12-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2020-12" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 12.6 .
+
+<https://example.org/observation/ESP-2021-01-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2021-01" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 34.0 .
+
+<https://example.org/observation/ESP-2021-01-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2021-01" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 11.4 .
+
+<https://example.org/observation/ESP-2021-02-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2021-02" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 2.5 .
+
+<https://example.org/observation/ESP-2021-02-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2021-02" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 14.3 .
+
+<https://example.org/observation/ESP-2021-03-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2021-03" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 47.1 .
+
+<https://example.org/observation/ESP-2021-03-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2021-03" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 13.7 .
+
+<https://example.org/observation/ESP-2021-04-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2021-04" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 48.0 .
+
+<https://example.org/observation/ESP-2021-04-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2021-04" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 15.6 .
+
+<https://example.org/observation/ESP-2021-05-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2021-05" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 48.4 .
+
+<https://example.org/observation/ESP-2021-05-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2021-05" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 19.5 .
+
+<https://example.org/observation/ESP-2021-06-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2021-06" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 17.8 .
+
+<https://example.org/observation/ESP-2021-06-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2021-06" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 23.5 .
+
+<https://example.org/observation/ESP-2021-07-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2021-07" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 3.4 .
+
+<https://example.org/observation/ESP-2021-07-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2021-07" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 25.9 .
+
+<https://example.org/observation/ESP-2021-08-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2021-08" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 3.0 .
+
+<https://example.org/observation/ESP-2021-08-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2021-08" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 27.0 .
+
+<https://example.org/observation/ESP-2021-09-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2021-09" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 32.6 .
+
+<https://example.org/observation/ESP-2021-09-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2021-09" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 24.8 .
+
+<https://example.org/observation/ESP-2021-10-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2021-10" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 35.1 .
+
+<https://example.org/observation/ESP-2021-10-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2021-10" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 20.3 .
+
+<https://example.org/observation/ESP-2021-11-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2021-11" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 44.1 .
+
+<https://example.org/observation/ESP-2021-11-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2021-11" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 14.4 .
+
+<https://example.org/observation/ESP-2021-12-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2021-12" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 8.8 .
+
+<https://example.org/observation/ESP-2021-12-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2021-12" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 14.1 .
+
+<https://example.org/observation/ESP-2022-01-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2022-01" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 8.0 .
+
+<https://example.org/observation/ESP-2022-01-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2022-01" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 11.3 .
+
+<https://example.org/observation/ESP-2022-02-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2022-02" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 3.2 .
+
+<https://example.org/observation/ESP-2022-02-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2022-02" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 13.2 .
+
+<https://example.org/observation/ESP-2022-03-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2022-03" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 176.6 .
+
+<https://example.org/observation/ESP-2022-03-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2022-03" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 13.8 .
+
+<https://example.org/observation/ESP-2022-04-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2022-04" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 77.2 .
+
+<https://example.org/observation/ESP-2022-04-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2022-04" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 15.1 .
+
+<https://example.org/observation/ESP-2022-05-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2022-05" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 51.5 .
+
+<https://example.org/observation/ESP-2022-05-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2022-05" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 20.8 .
+
+<https://example.org/observation/ESP-2022-06-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2022-06" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 1.6 .
+
+<https://example.org/observation/ESP-2022-06-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2022-06" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 24.8 .
+
+<https://example.org/observation/ESP-2022-07-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2022-07" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 2.5 .
+
+<https://example.org/observation/ESP-2022-07-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2022-07" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 27.6 .
+
+<https://example.org/observation/ESP-2022-08-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2022-08" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 5.9 .
+
+<https://example.org/observation/ESP-2022-08-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2022-08" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 28.3 .
+
+<https://example.org/observation/ESP-2022-09-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2022-09" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 25.1 .
+
+<https://example.org/observation/ESP-2022-09-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2022-09" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 25.2 .
+
+<https://example.org/observation/ESP-2022-10-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2022-10" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 10.4 .
+
+<https://example.org/observation/ESP-2022-10-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2022-10" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 21.7 .
+
+<https://example.org/observation/ESP-2022-11-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2022-11" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 5.9 .
+
+<https://example.org/observation/ESP-2022-11-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2022-11" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 18.2 .
+
+<https://example.org/observation/ESP-2022-12-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2022-12" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 19.9 .
+
+<https://example.org/observation/ESP-2022-12-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2022-12" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 14.8 .
+
+<https://example.org/observation/ESP-2023-01-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2023-01" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 1.3 .
+
+<https://example.org/observation/ESP-2023-01-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2023-01" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 11.9 .
+
+<https://example.org/observation/ESP-2023-02-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2023-02" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 15.4 .
+
+<https://example.org/observation/ESP-2023-02-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2023-02" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 11.5 .
+
+<https://example.org/observation/ESP-2023-03-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2023-03" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 3.7 .
+
+<https://example.org/observation/ESP-2023-03-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2023-03" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 16.4 .
+
+<https://example.org/observation/ESP-2023-04-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2023-04" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 1.3 .
+
+<https://example.org/observation/ESP-2023-04-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2023-04" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 18.0 .
+
+<https://example.org/observation/ESP-2023-05-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2023-05" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 81.9 .
+
+<https://example.org/observation/ESP-2023-05-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2023-05" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 19.2 .
+
+<https://example.org/observation/ESP-2023-06-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2023-06" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 29.7 .
+
+<https://example.org/observation/ESP-2023-06-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2023-06" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 24.2 .
+
+<https://example.org/observation/ESP-2023-07-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2023-07" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 2.0 .
+
+<https://example.org/observation/ESP-2023-07-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2023-07" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 27.8 .
+
+<https://example.org/observation/ESP-2023-08-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2023-08" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 20.0 .
+
+<https://example.org/observation/ESP-2023-08-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2023-08" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 27.3 .
+
+<https://example.org/observation/ESP-2023-09-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2023-09" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 56.0 .
+
+<https://example.org/observation/ESP-2023-09-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2023-09" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 23.9 .
+
+<https://example.org/observation/ESP-2023-10-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2023-10" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 16.6 .
+
+<https://example.org/observation/ESP-2023-10-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2023-10" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 21.8 .
+
+<https://example.org/observation/ESP-2023-11-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2023-11" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 0.0 .
+
+<https://example.org/observation/ESP-2023-11-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2023-11" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 17.4 .
+
+<https://example.org/observation/ESP-2023-12-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2023-12" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 1.1 .
+
+<https://example.org/observation/ESP-2023-12-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2023-12" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 13.3 .
+
+<https://example.org/observation/ESP-2024-01-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2024-01" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 17.6 .
+
+<https://example.org/observation/ESP-2024-01-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2024-01" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 13.9 .
+
+<https://example.org/observation/ESP-2024-02-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2024-02" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 15.7 .
+
+<https://example.org/observation/ESP-2024-02-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2024-02" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 14.4 .
+
+<https://example.org/observation/ESP-2024-03-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2024-03" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 28.6 .
+
+<https://example.org/observation/ESP-2024-03-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2024-03" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 15.4 .
+
+<https://example.org/observation/ESP-2024-04-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2024-04" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 17.4 .
+
+<https://example.org/observation/ESP-2024-04-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2024-04" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 16.7 .
+
+<https://example.org/observation/ESP-2024-05-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2024-05" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 7.0 .
+
+<https://example.org/observation/ESP-2024-05-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2024-05" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 19.8 .
+
+<https://example.org/observation/ESP-2024-06-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2024-06" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 10.7 .
+
+<https://example.org/observation/ESP-2024-06-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2024-06" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 23.6 .
+
+<https://example.org/observation/ESP-2024-07-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2024-07" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 5.2 .
+
+<https://example.org/observation/ESP-2024-07-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2024-07" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 26.5 .
+
+<https://example.org/observation/ESP-2024-08-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2024-08" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 18.6 .
+
+<https://example.org/observation/ESP-2024-08-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2024-08" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 27.6 .
+
+<https://example.org/observation/ESP-2024-09-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2024-09" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 53.3 .
+
+<https://example.org/observation/ESP-2024-09-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2024-09" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 23.8 .
+
+<https://example.org/observation/ESP-2024-10-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2024-10" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 100.2 .
+
+<https://example.org/observation/ESP-2024-10-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2024-10" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 21.1 .
+
+<https://example.org/observation/ESP-2024-11-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2024-11" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 6.6 .
+
+<https://example.org/observation/ESP-2024-11-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2024-11" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 17.6 .
+
+<https://example.org/observation/ESP-2024-12-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2024-12" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 12.5 .
+
+<https://example.org/observation/ESP-2024-12-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2024-12" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 13.4 .
+
+<https://example.org/observation/ESP-2025-01-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2025-01" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 7.6 .
+
+<https://example.org/observation/ESP-2025-01-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2025-01" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 13.4 .
+
+<https://example.org/observation/ESP-2025-02-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2025-02" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 17.1 .
+
+<https://example.org/observation/ESP-2025-02-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2025-02" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 12.9 .
+
+<https://example.org/observation/ESP-2025-03-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2025-03" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 136.9 .
+
+<https://example.org/observation/ESP-2025-03-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2025-03" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 14.1 .
+
+<https://example.org/observation/ESP-2025-04-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2025-04" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 28.5 .
+
+<https://example.org/observation/ESP-2025-04-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2025-04" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 17.5 .
+
+<https://example.org/observation/ESP-2025-05-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2025-05" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 21.9 .
+
+<https://example.org/observation/ESP-2025-05-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2025-05" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 20.1 .
+
+<https://example.org/observation/ESP-2025-06-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2025-06" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 2.6 .
+
+<https://example.org/observation/ESP-2025-06-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2025-06" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 25.8 .
+
+<https://example.org/observation/ESP-2025-07-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2025-07" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 26.3 .
+
+<https://example.org/observation/ESP-2025-07-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2025-07" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 27.4 .
+
+<https://example.org/observation/ESP-2025-08-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2025-08" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 1.0 .
+
+<https://example.org/observation/ESP-2025-08-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2025-08" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 28.0 .
+
+<https://example.org/observation/ESP-2025-09-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2025-09" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 32.1 .
+
+<https://example.org/observation/ESP-2025-09-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2025-09" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 24.6 .
+
+<https://example.org/observation/ESP-2025-10-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2025-10" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 67.1 .
+
+<https://example.org/observation/ESP-2025-10-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2025-10" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 20.6 .
+
+<https://example.org/observation/ESP-2025-11-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2025-11" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 7.2 .
+
+<https://example.org/observation/ESP-2025-11-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2025-11" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 16.0 .
+
+<https://example.org/observation/ESP-2025-12-precipitacion_mm> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2025-12" ;
+    schema:sameAs wd:Q25257 ;
+    schema:value 77.8 .
+
+<https://example.org/observation/ESP-2025-12-temp_media> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/temp_media> ;
+    schema:observationAbout <https://example.org/country/ESP> ;
+    schema:observationDate "2025-12" ;
+    schema:sameAs wd:Q11466 ;
+    schema:value 12.9 .
+
 <https://example.org/observation/EST-2019-07-precipitacion_mm> a schema:Observation ;
     schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
     schema:observationAbout <https://example.org/country/EST> ;
@@ -33854,1098 +34946,6 @@
     schema:sameAs wd:Q11466 ;
     schema:value -2.7 .
 
-<https://example.org/observation/TUR-2019-07-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2019-07" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 26.1 .
-
-<https://example.org/observation/TUR-2019-07-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2019-07" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 22.2 .
-
-<https://example.org/observation/TUR-2019-08-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2019-08" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 21.3 .
-
-<https://example.org/observation/TUR-2019-08-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2019-08" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 23.1 .
-
-<https://example.org/observation/TUR-2019-09-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2019-09" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 18.2 .
-
-<https://example.org/observation/TUR-2019-09-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2019-09" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 19.3 .
-
-<https://example.org/observation/TUR-2019-10-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2019-10" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 28.0 .
-
-<https://example.org/observation/TUR-2019-10-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2019-10" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 15.6 .
-
-<https://example.org/observation/TUR-2019-11-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2019-11" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 33.8 .
-
-<https://example.org/observation/TUR-2019-11-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2019-11" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 9.4 .
-
-<https://example.org/observation/TUR-2019-12-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2019-12" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 95.6 .
-
-<https://example.org/observation/TUR-2019-12-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2019-12" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 4.1 .
-
-<https://example.org/observation/TUR-2020-01-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2020-01" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 67.2 .
-
-<https://example.org/observation/TUR-2020-01-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2020-01" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 0.9 .
-
-<https://example.org/observation/TUR-2020-02-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2020-02" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 80.5 .
-
-<https://example.org/observation/TUR-2020-02-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2020-02" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 2.8 .
-
-<https://example.org/observation/TUR-2020-03-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2020-03" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 73.2 .
-
-<https://example.org/observation/TUR-2020-03-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2020-03" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 7.5 .
-
-<https://example.org/observation/TUR-2020-04-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2020-04" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 53.7 .
-
-<https://example.org/observation/TUR-2020-04-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2020-04" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 10.2 .
-
-<https://example.org/observation/TUR-2020-05-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2020-05" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 74.6 .
-
-<https://example.org/observation/TUR-2020-05-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2020-05" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 15.3 .
-
-<https://example.org/observation/TUR-2020-06-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2020-06" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 51.1 .
-
-<https://example.org/observation/TUR-2020-06-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2020-06" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 19.3 .
-
-<https://example.org/observation/TUR-2020-07-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2020-07" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 17.6 .
-
-<https://example.org/observation/TUR-2020-07-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2020-07" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 23.7 .
-
-<https://example.org/observation/TUR-2020-08-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2020-08" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 13.7 .
-
-<https://example.org/observation/TUR-2020-08-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2020-08" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 22.9 .
-
-<https://example.org/observation/TUR-2020-09-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2020-09" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 13.0 .
-
-<https://example.org/observation/TUR-2020-09-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2020-09" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 21.5 .
-
-<https://example.org/observation/TUR-2020-10-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2020-10" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 27.5 .
-
-<https://example.org/observation/TUR-2020-10-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2020-10" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 16.4 .
-
-<https://example.org/observation/TUR-2020-11-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2020-11" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 41.6 .
-
-<https://example.org/observation/TUR-2020-11-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2020-11" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 7.6 .
-
-<https://example.org/observation/TUR-2020-12-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2020-12" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 51.3 .
-
-<https://example.org/observation/TUR-2020-12-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2020-12" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 4.5 .
-
-<https://example.org/observation/TUR-2021-01-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2021-01" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 105.2 .
-
-<https://example.org/observation/TUR-2021-01-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2021-01" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 2.8 .
-
-<https://example.org/observation/TUR-2021-02-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2021-02" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 41.6 .
-
-<https://example.org/observation/TUR-2021-02-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2021-02" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 3.8 .
-
-<https://example.org/observation/TUR-2021-03-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2021-03" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 87.0 .
-
-<https://example.org/observation/TUR-2021-03-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2021-03" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 5.0 .
-
-<https://example.org/observation/TUR-2021-04-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2021-04" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 37.3 .
-
-<https://example.org/observation/TUR-2021-04-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2021-04" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 11.4 .
-
-<https://example.org/observation/TUR-2021-05-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2021-05" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 27.2 .
-
-<https://example.org/observation/TUR-2021-05-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2021-05" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 16.9 .
-
-<https://example.org/observation/TUR-2021-06-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2021-06" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 43.7 .
-
-<https://example.org/observation/TUR-2021-06-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2021-06" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 19.3 .
-
-<https://example.org/observation/TUR-2021-07-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2021-07" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 18.6 .
-
-<https://example.org/observation/TUR-2021-07-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2021-07" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 23.7 .
-
-<https://example.org/observation/TUR-2021-08-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2021-08" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 25.7 .
-
-<https://example.org/observation/TUR-2021-08-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2021-08" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 23.8 .
-
-<https://example.org/observation/TUR-2021-09-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2021-09" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 35.7 .
-
-<https://example.org/observation/TUR-2021-09-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2021-09" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 18.6 .
-
-<https://example.org/observation/TUR-2021-10-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2021-10" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 32.3 .
-
-<https://example.org/observation/TUR-2021-10-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2021-10" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 13.1 .
-
-<https://example.org/observation/TUR-2021-11-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2021-11" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 51.2 .
-
-<https://example.org/observation/TUR-2021-11-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2021-11" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 9.3 .
-
-<https://example.org/observation/TUR-2021-12-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2021-12" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 89.9 .
-
-<https://example.org/observation/TUR-2021-12-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2021-12" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 3.7 .
-
-<https://example.org/observation/TUR-2022-01-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2022-01" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 89.5 .
-
-<https://example.org/observation/TUR-2022-01-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2022-01" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value -0.1 .
-
-<https://example.org/observation/TUR-2022-02-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2022-02" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 66.3 .
-
-<https://example.org/observation/TUR-2022-02-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2022-02" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 3.2 .
-
-<https://example.org/observation/TUR-2022-03-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2022-03" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 79.2 .
-
-<https://example.org/observation/TUR-2022-03-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2022-03" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 2.2 .
-
-<https://example.org/observation/TUR-2022-04-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2022-04" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 28.7 .
-
-<https://example.org/observation/TUR-2022-04-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2022-04" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 12.2 .
-
-<https://example.org/observation/TUR-2022-05-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2022-05" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 53.7 .
-
-<https://example.org/observation/TUR-2022-05-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2022-05" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 14.7 .
-
-<https://example.org/observation/TUR-2022-06-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2022-06" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 67.2 .
-
-<https://example.org/observation/TUR-2022-06-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2022-06" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 20.0 .
-
-<https://example.org/observation/TUR-2022-07-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2022-07" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 12.1 .
-
-<https://example.org/observation/TUR-2022-07-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2022-07" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 22.6 .
-
-<https://example.org/observation/TUR-2022-08-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2022-08" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 21.6 .
-
-<https://example.org/observation/TUR-2022-08-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2022-08" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 24.0 .
-
-<https://example.org/observation/TUR-2022-09-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2022-09" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 25.5 .
-
-<https://example.org/observation/TUR-2022-09-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2022-09" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 19.8 .
-
-<https://example.org/observation/TUR-2022-10-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2022-10" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 29.8 .
-
-<https://example.org/observation/TUR-2022-10-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2022-10" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 14.4 .
-
-<https://example.org/observation/TUR-2022-11-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2022-11" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 47.1 .
-
-<https://example.org/observation/TUR-2022-11-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2022-11" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 9.4 .
-
-<https://example.org/observation/TUR-2022-12-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2022-12" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 40.5 .
-
-<https://example.org/observation/TUR-2022-12-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2022-12" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 5.2 .
-
-<https://example.org/observation/TUR-2023-01-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2023-01" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 43.6 .
-
-<https://example.org/observation/TUR-2023-01-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2023-01" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 2.8 .
-
-<https://example.org/observation/TUR-2023-02-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2023-02" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 43.5 .
-
-<https://example.org/observation/TUR-2023-02-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2023-02" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 1.5 .
-
-<https://example.org/observation/TUR-2023-03-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2023-03" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 93.1 .
-
-<https://example.org/observation/TUR-2023-03-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2023-03" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 7.5 .
-
-<https://example.org/observation/TUR-2023-04-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2023-04" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 96.8 .
-
-<https://example.org/observation/TUR-2023-04-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2023-04" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 10.2 .
-
-<https://example.org/observation/TUR-2023-05-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2023-05" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 72.3 .
-
-<https://example.org/observation/TUR-2023-05-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2023-05" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 14.2 .
-
-<https://example.org/observation/TUR-2023-06-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2023-06" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 59.0 .
-
-<https://example.org/observation/TUR-2023-06-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2023-06" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 19.0 .
-
-<https://example.org/observation/TUR-2023-07-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2023-07" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 24.3 .
-
-<https://example.org/observation/TUR-2023-07-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2023-07" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 23.2 .
-
-<https://example.org/observation/TUR-2023-08-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2023-08" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 13.0 .
-
-<https://example.org/observation/TUR-2023-08-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2023-08" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 24.8 .
-
-<https://example.org/observation/TUR-2023-09-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2023-09" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 19.0 .
-
-<https://example.org/observation/TUR-2023-09-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2023-09" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 20.3 .
-
-<https://example.org/observation/TUR-2023-10-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2023-10" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 35.6 .
-
-<https://example.org/observation/TUR-2023-10-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2023-10" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 15.4 .
-
-<https://example.org/observation/TUR-2023-11-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2023-11" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 113.5 .
-
-<https://example.org/observation/TUR-2023-11-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2023-11" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 10.5 .
-
-<https://example.org/observation/TUR-2023-12-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2023-12" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 70.0 .
-
-<https://example.org/observation/TUR-2023-12-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2023-12" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 5.8 .
-
-<https://example.org/observation/TUR-2024-01-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2024-01" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 91.7 .
-
-<https://example.org/observation/TUR-2024-01-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2024-01" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 3.1 .
-
-<https://example.org/observation/TUR-2024-02-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2024-02" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 36.6 .
-
-<https://example.org/observation/TUR-2024-02-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2024-02" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 5.3 .
-
-<https://example.org/observation/TUR-2024-03-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2024-03" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 75.2 .
-
-<https://example.org/observation/TUR-2024-03-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2024-03" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 7.3 .
-
-<https://example.org/observation/TUR-2024-04-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2024-04" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 30.3 .
-
-<https://example.org/observation/TUR-2024-04-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2024-04" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 14.2 .
-
-<https://example.org/observation/TUR-2024-05-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2024-05" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 78.4 .
-
-<https://example.org/observation/TUR-2024-05-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2024-05" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 14.8 .
-
-<https://example.org/observation/TUR-2024-06-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2024-06" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 14.7 .
-
-<https://example.org/observation/TUR-2024-06-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2024-06" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 21.2 .
-
-<https://example.org/observation/TUR-2024-07-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2024-07" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 41.4 .
-
-<https://example.org/observation/TUR-2024-07-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2024-07" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 23.8 .
-
-<https://example.org/observation/TUR-2024-08-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2024-08" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 18.7 .
-
-<https://example.org/observation/TUR-2024-08-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2024-08" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 24.4 .
-
-<https://example.org/observation/TUR-2024-09-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2024-09" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 42.6 .
-
-<https://example.org/observation/TUR-2024-09-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2024-09" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 20.3 .
-
-<https://example.org/observation/TUR-2024-10-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2024-10" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 29.6 .
-
-<https://example.org/observation/TUR-2024-10-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2024-10" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 14.1 .
-
-<https://example.org/observation/TUR-2024-11-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2024-11" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 55.5 .
-
-<https://example.org/observation/TUR-2024-11-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2024-11" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 7.4 .
-
-<https://example.org/observation/TUR-2024-12-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2024-12" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 79.6 .
-
-<https://example.org/observation/TUR-2024-12-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2024-12" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 3.7 .
-
-<https://example.org/observation/TUR-2025-01-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2025-01" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 34.9 .
-
-<https://example.org/observation/TUR-2025-01-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2025-01" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 3.0 .
-
-<https://example.org/observation/TUR-2025-02-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2025-02" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 47.2 .
-
-<https://example.org/observation/TUR-2025-02-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2025-02" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 0.3 .
-
-<https://example.org/observation/TUR-2025-03-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2025-03" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 34.0 .
-
-<https://example.org/observation/TUR-2025-03-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2025-03" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 8.4 .
-
-<https://example.org/observation/TUR-2025-04-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2025-04" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 81.4 .
-
-<https://example.org/observation/TUR-2025-04-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2025-04" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 10.3 .
-
-<https://example.org/observation/TUR-2025-05-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2025-05" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 53.9 .
-
-<https://example.org/observation/TUR-2025-05-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2025-05" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 15.6 .
-
-<https://example.org/observation/TUR-2025-06-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2025-06" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 17.6 .
-
-<https://example.org/observation/TUR-2025-06-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2025-06" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 20.5 .
-
-<https://example.org/observation/TUR-2025-07-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2025-07" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 17.4 .
-
-<https://example.org/observation/TUR-2025-07-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2025-07" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 24.4 .
-
-<https://example.org/observation/TUR-2025-08-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2025-08" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 11.8 .
-
-<https://example.org/observation/TUR-2025-08-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2025-08" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 24.2 .
-
-<https://example.org/observation/TUR-2025-09-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2025-09" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 23.6 .
-
-<https://example.org/observation/TUR-2025-09-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2025-09" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 19.6 .
-
-<https://example.org/observation/TUR-2025-10-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2025-10" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 59.8 .
-
-<https://example.org/observation/TUR-2025-10-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2025-10" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 13.9 .
-
-<https://example.org/observation/TUR-2025-11-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2025-11" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 37.3 .
-
-<https://example.org/observation/TUR-2025-11-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2025-11" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 10.4 .
-
-<https://example.org/observation/TUR-2025-12-precipitacion_mm> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2025-12" ;
-    schema:sameAs wd:Q25257 ;
-    schema:value 63.9 .
-
-<https://example.org/observation/TUR-2025-12-temp_media> a schema:Observation ;
-    schema:measurementQualifier <https://example.org/measure/temp_media> ;
-    schema:observationAbout <https://example.org/country/TUR> ;
-    schema:observationDate "2025-12" ;
-    schema:sameAs wd:Q11466 ;
-    schema:value 4.1 .
-
 <https://example.org/observation/UKR-2019-07-precipitacion_mm> a schema:Observation ;
     schema:measurementQualifier <https://example.org/measure/precipitacion_mm> ;
     schema:observationAbout <https://example.org/country/UKR> ;
@@ -36066,6 +36066,10 @@
     schema:identifier "DNK" ;
     schema:sameAs wd:Q35 .
 
+<https://example.org/country/ESP> a schema:Country ;
+    schema:identifier "ESP" ;
+    schema:sameAs wd:Q11959 .
+
 <https://example.org/country/EST> a schema:Country ;
     schema:identifier "EST" ;
     schema:sameAs wd:Q191 .
@@ -36161,10 +36165,6 @@
 <https://example.org/country/SWE> a schema:Country ;
     schema:identifier "SWE" ;
     schema:sameAs wd:Q34 .
-
-<https://example.org/country/TUR> a schema:Country ;
-    schema:identifier "TUR" ;
-    schema:sameAs wd:Q43 .
 
 <https://example.org/country/UKR> a schema:Country ;
     schema:identifier "UKR" ;

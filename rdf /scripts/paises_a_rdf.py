@@ -9,12 +9,15 @@ Modelo: una schema:Observation por país, año y medida (pib / hdi).
 import csv
 from rdflib import Graph, URIRef, Literal, Namespace
 from rdflib.namespace import RDF, XSD
+from pathlib import Path
 
 # Configuración
 domain = 'https://example.org/'
 
-csv_file = './csv/paises_limpio.csv'
-output_file = './schema/paises_schema.ttl'
+base = Path(__file__).resolve().parent.parent 
+
+csv_file = base / 'csv' / 'paises_limpio.csv'
+output_file = base / 'schema' / 'paises_schema.ttl'
 
 
 # Namespaces y grafo

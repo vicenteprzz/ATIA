@@ -11,12 +11,14 @@ una para la temperatura media y otra para la precipitación (país, mes, año, m
 import csv
 from rdflib import Graph, URIRef, Literal, Namespace
 from rdflib.namespace import RDF, XSD
-
+from pathlib import Path
 # Configuración
 domain = 'https://example.org/'
 
-csv_file = './csv/clima_limpio.csv'
-output_file = './schema/clima_schema.ttl'
+base = Path(__file__).resolve().parent.parent   
+
+csv_file = base / 'csv' / 'clima_completo.csv'
+output_file = base / 'schema' / 'clima_schema.ttl'
 
 
 # Namespaces y grafo
@@ -65,8 +67,8 @@ paises = {
     'SVK': 'Q214',   # Eslovaquia
     'SVN': 'Q215',   # Eslovenia
     'SWE': 'Q34',    # Suecia
-    'TUR': 'Q43',    # Turquía 
     'UKR': 'Q212',   # Ucrania
+    'ESP': 'Q11959'  # Alicante 
 }
 
 # Diccionario: columna numérica del CSV -> código de la entidad en Wikidata
