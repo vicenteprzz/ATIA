@@ -1,0 +1,3274 @@
+@prefix schema: <https://schema.org/> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://example.org/observation/AUT-2019-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/AUT> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.928 .
+
+<https://example.org/observation/AUT-2019-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/AUT> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 50010.449 .
+
+<https://example.org/observation/AUT-2020-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/AUT> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.925 .
+
+<https://example.org/observation/AUT-2020-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/AUT> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 48764.175 .
+
+<https://example.org/observation/AUT-2021-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/AUT> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.93 .
+
+<https://example.org/observation/AUT-2021-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/AUT> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 53827.338 .
+
+<https://example.org/observation/AUT-2022-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/AUT> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.927 .
+
+<https://example.org/observation/AUT-2022-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/AUT> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 52748.753 .
+
+<https://example.org/observation/AUT-2023-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/AUT> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.93 .
+
+<https://example.org/observation/AUT-2023-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/AUT> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 56763.597 .
+
+<https://example.org/observation/AUT-2024-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/AUT> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.931 .
+
+<https://example.org/observation/AUT-2024-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/AUT> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 58373.328 .
+
+<https://example.org/observation/AUT-2025-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/AUT> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.931 .
+
+<https://example.org/observation/AUT-2025-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/AUT> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 63180.101 .
+
+<https://example.org/observation/BEL-2019-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/BEL> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.945 .
+
+<https://example.org/observation/BEL-2019-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/BEL> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 46858.358 .
+
+<https://example.org/observation/BEL-2020-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/BEL> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.939 .
+
+<https://example.org/observation/BEL-2020-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/BEL> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 45933.801 .
+
+<https://example.org/observation/BEL-2021-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/BEL> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.948 .
+
+<https://example.org/observation/BEL-2021-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/BEL> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 51833.16 .
+
+<https://example.org/observation/BEL-2022-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/BEL> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.945 .
+
+<https://example.org/observation/BEL-2022-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/BEL> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 50951.956 .
+
+<https://example.org/observation/BEL-2023-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/BEL> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.951 .
+
+<https://example.org/observation/BEL-2023-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/BEL> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 55435.394 .
+
+<https://example.org/observation/BEL-2024-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/BEL> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.952 .
+
+<https://example.org/observation/BEL-2024-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/BEL> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 56763.589 .
+
+<https://example.org/observation/BEL-2025-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/BEL> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.954 .
+
+<https://example.org/observation/BEL-2025-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/BEL> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 61013.696 .
+
+<https://example.org/observation/BGR-2019-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/BGR> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.835 .
+
+<https://example.org/observation/BGR-2019-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/BGR> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 9855.906 .
+
+<https://example.org/observation/BGR-2020-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/BGR> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.826 .
+
+<https://example.org/observation/BGR-2020-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/BGR> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 10206.626 .
+
+<https://example.org/observation/BGR-2021-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/BGR> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.817 .
+
+<https://example.org/observation/BGR-2021-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/BGR> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 12346.576 .
+
+<https://example.org/observation/BGR-2022-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/BGR> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.835 .
+
+<https://example.org/observation/BGR-2022-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/BGR> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 14069.465 .
+
+<https://example.org/observation/BGR-2023-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/BGR> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.845 .
+
+<https://example.org/observation/BGR-2023-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/BGR> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 15861.735 .
+
+<https://example.org/observation/BGR-2024-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/BGR> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.847 .
+
+<https://example.org/observation/BGR-2024-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/BGR> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 17610.302 .
+
+<https://example.org/observation/BGR-2025-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/BGR> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.85 .
+
+<https://example.org/observation/BGR-2025-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/BGR> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 20398.589 .
+
+<https://example.org/observation/CHE-2019-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/CHE> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.965 .
+
+<https://example.org/observation/CHE-2019-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/CHE> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 86218.63 .
+
+<https://example.org/observation/CHE-2020-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/CHE> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.963 .
+
+<https://example.org/observation/CHE-2020-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/CHE> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 87810.799 .
+
+<https://example.org/observation/CHE-2021-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/CHE> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.968 .
+
+<https://example.org/observation/CHE-2021-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/CHE> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 96899.621 .
+
+<https://example.org/observation/CHE-2022-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/CHE> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.966 .
+
+<https://example.org/observation/CHE-2022-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/CHE> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 98209.969 .
+
+<https://example.org/observation/CHE-2023-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/CHE> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.97 .
+
+<https://example.org/observation/CHE-2023-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/CHE> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 105725.414 .
+
+<https://example.org/observation/CHE-2024-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/CHE> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.971 .
+
+<https://example.org/observation/CHE-2024-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/CHE> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 109132.099 .
+
+<https://example.org/observation/CHE-2025-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/CHE> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.972 .
+
+<https://example.org/observation/CHE-2025-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/CHE> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 117191.001 .
+
+<https://example.org/observation/CZE-2019-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/CZE> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.903 .
+
+<https://example.org/observation/CZE-2019-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/CZE> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 24013.061 .
+
+<https://example.org/observation/CZE-2020-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/CZE> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.898 .
+
+<https://example.org/observation/CZE-2020-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/CZE> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 23464.296 .
+
+<https://example.org/observation/CZE-2021-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/CZE> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.901 .
+
+<https://example.org/observation/CZE-2021-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/CZE> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 27667.664 .
+
+<https://example.org/observation/CZE-2022-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/CZE> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.911 .
+
+<https://example.org/observation/CZE-2022-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/CZE> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 27876.28 .
+
+<https://example.org/observation/CZE-2023-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/CZE> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.915 .
+
+<https://example.org/observation/CZE-2023-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/CZE> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 31800.883 .
+
+<https://example.org/observation/CZE-2024-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/CZE> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.918 .
+
+<https://example.org/observation/CZE-2024-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/CZE> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 31783.601 .
+
+<https://example.org/observation/CZE-2025-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/CZE> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.921 .
+
+<https://example.org/observation/CZE-2025-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/CZE> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 36287.519 .
+
+<https://example.org/observation/DEU-2019-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/DEU> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.957 .
+
+<https://example.org/observation/DEU-2019-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/DEU> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 48454.921 .
+
+<https://example.org/observation/DEU-2020-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/DEU> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.955 .
+
+<https://example.org/observation/DEU-2020-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/DEU> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 48328.493 .
+
+<https://example.org/observation/DEU-2021-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/DEU> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.958 .
+
+<https://example.org/observation/DEU-2021-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/DEU> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 53595.392 .
+
+<https://example.org/observation/DEU-2022-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/DEU> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.955 .
+
+<https://example.org/observation/DEU-2022-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/DEU> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 51215.013 .
+
+<https://example.org/observation/DEU-2023-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/DEU> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.959 .
+
+<https://example.org/observation/DEU-2023-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/DEU> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 55255.645 .
+
+<https://example.org/observation/DEU-2024-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/DEU> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.96 .
+
+<https://example.org/observation/DEU-2024-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/DEU> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 56837.802 .
+
+<https://example.org/observation/DEU-2025-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/DEU> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.96 .
+
+<https://example.org/observation/DEU-2025-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/DEU> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 61255.245 .
+
+<https://example.org/observation/DNK-2019-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/DNK> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.953 .
+
+<https://example.org/observation/DNK-2019-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/DNK> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 59489.614 .
+
+<https://example.org/observation/DNK-2020-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/DNK> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.954 .
+
+<https://example.org/observation/DNK-2020-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/DNK> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 61075.932 .
+
+<https://example.org/observation/DNK-2021-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/DNK> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.958 .
+
+<https://example.org/observation/DNK-2021-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/DNK> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 69538.862 .
+
+<https://example.org/observation/DNK-2022-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/DNK> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.959 .
+
+<https://example.org/observation/DNK-2022-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/DNK> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 68122.941 .
+
+<https://example.org/observation/DNK-2023-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/DNK> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.962 .
+
+<https://example.org/observation/DNK-2023-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/DNK> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 68045.993 .
+
+<https://example.org/observation/DNK-2024-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/DNK> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.964 .
+
+<https://example.org/observation/DNK-2024-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/DNK> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 72641.711 .
+
+<https://example.org/observation/DNK-2025-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/DNK> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.966 .
+
+<https://example.org/observation/DNK-2025-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/DNK> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 78586.545 .
+
+<https://example.org/observation/EST-2019-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/EST> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.901 .
+
+<https://example.org/observation/EST-2019-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/EST> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 24024.686 .
+
+<https://example.org/observation/EST-2020-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/EST> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.901 .
+
+<https://example.org/observation/EST-2020-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/EST> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 23915.611 .
+
+<https://example.org/observation/EST-2021-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/EST> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.899 .
+
+<https://example.org/observation/EST-2021-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/EST> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 27969.745 .
+
+<https://example.org/observation/EST-2022-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/EST> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.902 .
+
+<https://example.org/observation/EST-2022-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/EST> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 28473.558 .
+
+<https://example.org/observation/EST-2023-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/EST> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.905 .
+
+<https://example.org/observation/EST-2023-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/EST> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 30118.417 .
+
+<https://example.org/observation/EST-2024-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/EST> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.906 .
+
+<https://example.org/observation/EST-2024-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/EST> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 31446.722 .
+
+<https://example.org/observation/EST-2025-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/EST> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.907 .
+
+<https://example.org/observation/EST-2025-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/EST> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 34636.01 .
+
+<https://example.org/observation/FIN-2019-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/FIN> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.947 .
+
+<https://example.org/observation/FIN-2019-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/FIN> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 48395.834 .
+
+<https://example.org/observation/FIN-2020-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/FIN> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.947 .
+
+<https://example.org/observation/FIN-2020-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/FIN> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 48827.138 .
+
+<https://example.org/observation/FIN-2021-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/FIN> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.949 .
+
+<https://example.org/observation/FIN-2021-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/FIN> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 53203.799 .
+
+<https://example.org/observation/FIN-2022-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/FIN> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.946 .
+
+<https://example.org/observation/FIN-2022-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/FIN> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 50463.285 .
+
+<https://example.org/observation/FIN-2023-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/FIN> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.948 .
+
+<https://example.org/observation/FIN-2023-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/FIN> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 53016.975 .
+
+<https://example.org/observation/FIN-2024-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/FIN> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.948 .
+
+<https://example.org/observation/FIN-2024-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/FIN> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 53322.341 .
+
+<https://example.org/observation/FIN-2025-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/FIN> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.948 .
+
+<https://example.org/observation/FIN-2025-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/FIN> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 56753.269 .
+
+<https://example.org/observation/FRA-2019-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/FRA> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.914 .
+
+<https://example.org/observation/FRA-2019-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/FRA> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 40487.302 .
+
+<https://example.org/observation/FRA-2020-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/FRA> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.909 .
+
+<https://example.org/observation/FRA-2020-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/FRA> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 39230.928 .
+
+<https://example.org/observation/FRA-2021-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/FRA> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.915 .
+
+<https://example.org/observation/FRA-2021-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/FRA> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 43848.345 .
+
+<https://example.org/observation/FRA-2022-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/FRA> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.916 .
+
+<https://example.org/observation/FRA-2022-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/FRA> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 41095.77 .
+
+<https://example.org/observation/FRA-2023-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/FRA> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.92 .
+
+<https://example.org/observation/FRA-2023-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/FRA> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 44806.929 .
+
+<https://example.org/observation/FRA-2024-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/FRA> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.922 .
+
+<https://example.org/observation/FRA-2024-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/FRA> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 46298.338 .
+
+<https://example.org/observation/FRA-2025-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/FRA> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.923 .
+
+<https://example.org/observation/FRA-2025-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/FRA> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 49128.501 .
+
+<https://example.org/observation/GBR-2019-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/GBR> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.941 .
+
+<https://example.org/observation/GBR-2019-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/GBR> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 43386.655 .
+
+<https://example.org/observation/GBR-2020-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/GBR> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.93 .
+
+<https://example.org/observation/GBR-2020-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/GBR> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 40979.024 .
+
+<https://example.org/observation/GBR-2021-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/GBR> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.941 .
+
+<https://example.org/observation/GBR-2021-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/GBR> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 47916.524 .
+
+<https://example.org/observation/GBR-2022-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/GBR> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.946 .
+
+<https://example.org/observation/GBR-2022-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/GBR> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 47385.776 .
+
+<https://example.org/observation/GBR-2023-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/GBR> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.946 .
+
+<https://example.org/observation/GBR-2023-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/GBR> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 50197.443 .
+
+<https://example.org/observation/GBR-2024-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/GBR> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.947 .
+
+<https://example.org/observation/GBR-2024-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/GBR> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 53602.257 .
+
+<https://example.org/observation/GBR-2025-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/GBR> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.948 .
+
+<https://example.org/observation/GBR-2025-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/GBR> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 57740.646 .
+
+<https://example.org/observation/GEO-2019-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/GEO> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.83 .
+
+<https://example.org/observation/GEO-2019-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/GEO> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 4738.796 .
+
+<https://example.org/observation/GEO-2020-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/GEO> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.822 .
+
+<https://example.org/observation/GEO-2020-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/GEO> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 4308.286 .
+
+<https://example.org/observation/GEO-2021-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/GEO> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.819 .
+
+<https://example.org/observation/GEO-2021-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/GEO> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 5055.161 .
+
+<https://example.org/observation/GEO-2022-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/GEO> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.838 .
+
+<https://example.org/observation/GEO-2022-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/GEO> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 6773.539 .
+
+<https://example.org/observation/GEO-2023-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/GEO> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.844 .
+
+<https://example.org/observation/GEO-2023-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/GEO> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 8237.416 .
+
+<https://example.org/observation/GEO-2024-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/GEO> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.847 .
+
+<https://example.org/observation/GEO-2024-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/GEO> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 8700.924 .
+
+<https://example.org/observation/GEO-2025-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/GEO> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.851 .
+
+<https://example.org/observation/GEO-2025-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/GEO> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 9704.91 .
+
+<https://example.org/observation/GRC-2019-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/GRC> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.896 .
+
+<https://example.org/observation/GRC-2019-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/GRC> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 19494.533 .
+
+<https://example.org/observation/GRC-2020-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/GRC> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.896 .
+
+<https://example.org/observation/GRC-2020-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/GRC> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 18017.258 .
+
+<https://example.org/observation/GRC-2021-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/GRC> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.897 .
+
+<https://example.org/observation/GRC-2021-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/GRC> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 20695.578 .
+
+<https://example.org/observation/GRC-2022-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/GRC> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.897 .
+
+<https://example.org/observation/GRC-2022-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/GRC> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 20853.518 .
+
+<https://example.org/observation/GRC-2023-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/GRC> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.908 .
+
+<https://example.org/observation/GRC-2023-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/GRC> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 23362.747 .
+
+<https://example.org/observation/GRC-2024-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/GRC> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.911 .
+
+<https://example.org/observation/GRC-2024-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/GRC> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 24688.425 .
+
+<https://example.org/observation/GRC-2025-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/GRC> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.914 .
+
+<https://example.org/observation/GRC-2025-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/GRC> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 27040.815 .
+
+<https://example.org/observation/HRV-2019-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/HRV> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.872 .
+
+<https://example.org/observation/HRV-2019-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/HRV> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 15566.921 .
+
+<https://example.org/observation/HRV-2020-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/HRV> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.867 .
+
+<https://example.org/observation/HRV-2020-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/HRV> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 14796.716 .
+
+<https://example.org/observation/HRV-2021-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/HRV> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.876 .
+
+<https://example.org/observation/HRV-2021-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/HRV> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 17801.412 .
+
+<https://example.org/observation/HRV-2022-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/HRV> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.886 .
+
+<https://example.org/observation/HRV-2022-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/HRV> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 18478.926 .
+
+<https://example.org/observation/HRV-2023-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/HRV> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.889 .
+
+<https://example.org/observation/HRV-2023-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/HRV> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 22188.932 .
+
+<https://example.org/observation/HRV-2024-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/HRV> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.893 .
+
+<https://example.org/observation/HRV-2024-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/HRV> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 24044.089 .
+
+<https://example.org/observation/HRV-2025-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/HRV> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.898 .
+
+<https://example.org/observation/HRV-2025-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/HRV> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 27106.217 .
+
+<https://example.org/observation/HUN-2019-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/HUN> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.861 .
+
+<https://example.org/observation/HUN-2019-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/HUN> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 17002.758 .
+
+<https://example.org/observation/HUN-2020-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/HUN> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.857 .
+
+<https://example.org/observation/HUN-2020-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/HUN> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 16355.505 .
+
+<https://example.org/observation/HUN-2021-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/HUN> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.852 .
+
+<https://example.org/observation/HUN-2021-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/HUN> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 18991.056 .
+
+<https://example.org/observation/HUN-2022-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/HUN> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.867 .
+
+<https://example.org/observation/HUN-2022-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/HUN> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 18499.915 .
+
+<https://example.org/observation/HUN-2023-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/HUN> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.87 .
+
+<https://example.org/observation/HUN-2023-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/HUN> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 22198.381 .
+
+<https://example.org/observation/HUN-2024-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/HUN> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.872 .
+
+<https://example.org/observation/HUN-2024-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/HUN> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 23265.905 .
+
+<https://example.org/observation/HUN-2025-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/HUN> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.875 .
+
+<https://example.org/observation/HUN-2025-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/HUN> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 25850.153 .
+
+<https://example.org/observation/IRL-2019-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/IRL> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.947 .
+
+<https://example.org/observation/IRL-2019-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/IRL> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 81492.084 .
+
+<https://example.org/observation/IRL-2020-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/IRL> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.948 .
+
+<https://example.org/observation/IRL-2020-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/IRL> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 85986.829 .
+
+<https://example.org/observation/IRL-2021-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/IRL> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.946 .
+
+<https://example.org/observation/IRL-2021-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/IRL> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 103630.153 .
+
+<https://example.org/observation/IRL-2022-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/IRL> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.947 .
+
+<https://example.org/observation/IRL-2022-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/IRL> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 105228.632 .
+
+<https://example.org/observation/IRL-2023-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/IRL> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.949 .
+
+<https://example.org/observation/IRL-2023-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/IRL> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 105703.967 .
+
+<https://example.org/observation/IRL-2024-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/IRL> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.95 .
+
+<https://example.org/observation/IRL-2024-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/IRL> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 112190.647 .
+
+<https://example.org/observation/IRL-2025-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/IRL> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.95 .
+
+<https://example.org/observation/IRL-2025-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/IRL> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 123788.874 .
+
+<https://example.org/observation/ISL-2019-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/ISL> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.969 .
+
+<https://example.org/observation/ISL-2019-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/ISL> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 71496.364 .
+
+<https://example.org/observation/ISL-2020-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/ISL> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.965 .
+
+<https://example.org/observation/ISL-2020-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/ISL> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 62237.431 .
+
+<https://example.org/observation/ISL-2021-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/ISL> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.967 .
+
+<https://example.org/observation/ISL-2021-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/ISL> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 73220.805 .
+
+<https://example.org/observation/ISL-2022-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/ISL> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.964 .
+
+<https://example.org/observation/ISL-2022-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/ISL> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 79953.047 .
+
+<https://example.org/observation/ISL-2023-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/ISL> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.972 .
+
+<https://example.org/observation/ISL-2023-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/ISL> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 84376.188 .
+
+<https://example.org/observation/ISL-2024-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/ISL> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.973 .
+
+<https://example.org/observation/ISL-2024-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/ISL> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 86452.491 .
+
+<https://example.org/observation/ISL-2025-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/ISL> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.974 .
+
+<https://example.org/observation/ISL-2025-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/ISL> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 98783.212 .
+
+<https://example.org/observation/ITA-2019-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/ITA> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.906 .
+
+<https://example.org/observation/ITA-2019-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/ITA> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 33766.987 .
+
+<https://example.org/observation/ITA-2020-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/ITA> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.899 .
+
+<https://example.org/observation/ITA-2020-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/ITA> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 31956.874 .
+
+<https://example.org/observation/ITA-2021-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/ITA> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.908 .
+
+<https://example.org/observation/ITA-2021-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/ITA> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 36812.907 .
+
+<https://example.org/observation/ITA-2022-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/ITA> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.905 .
+
+<https://example.org/observation/ITA-2022-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/ITA> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 35672.007 .
+
+<https://example.org/observation/ITA-2023-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/ITA> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.915 .
+
+<https://example.org/observation/ITA-2023-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/ITA> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 39282.392 .
+
+<https://example.org/observation/ITA-2024-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/ITA> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.917 .
+
+<https://example.org/observation/ITA-2024-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/ITA> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 40404.73 .
+
+<https://example.org/observation/ITA-2025-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/ITA> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.92 .
+
+<https://example.org/observation/ITA-2025-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/ITA> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 43270.357 .
+
+<https://example.org/observation/LTU-2019-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/LTU> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.894 .
+
+<https://example.org/observation/LTU-2019-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/LTU> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 19612.267 .
+
+<https://example.org/observation/LTU-2020-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/LTU> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.888 .
+
+<https://example.org/observation/LTU-2020-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/LTU> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 20407.379 .
+
+<https://example.org/observation/LTU-2021-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/LTU> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.887 .
+
+<https://example.org/observation/LTU-2021-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/LTU> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 23893.854 .
+
+<https://example.org/observation/LTU-2022-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/LTU> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.888 .
+
+<https://example.org/observation/LTU-2022-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/LTU> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 24963.369 .
+
+<https://example.org/observation/LTU-2023-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/LTU> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.895 .
+
+<https://example.org/observation/LTU-2023-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/LTU> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 27995.665 .
+
+<https://example.org/observation/LTU-2024-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/LTU> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.895 .
+
+<https://example.org/observation/LTU-2024-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/LTU> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 29596.15 .
+
+<https://example.org/observation/LTU-2025-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/LTU> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.896 .
+
+<https://example.org/observation/LTU-2025-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/LTU> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 32915.936 .
+
+<https://example.org/observation/LUX-2019-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/LUX> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.916 .
+
+<https://example.org/observation/LUX-2019-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/LUX> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 113830.259 .
+
+<https://example.org/observation/LUX-2020-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/LUX> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.916 .
+
+<https://example.org/observation/LUX-2020-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/LUX> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 117570.581 .
+
+<https://example.org/observation/LUX-2021-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/LUX> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.918 .
+
+<https://example.org/observation/LUX-2021-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/LUX> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 136190.492 .
+
+<https://example.org/observation/LUX-2022-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/LUX> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.922 .
+
+<https://example.org/observation/LUX-2022-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/LUX> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 125295.365 .
+
+<https://example.org/observation/LUX-2023-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/LUX> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.922 .
+
+<https://example.org/observation/LUX-2023-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/LUX> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 134402.55 .
+
+<https://example.org/observation/LUX-2024-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/LUX> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.924 .
+
+<https://example.org/observation/LUX-2024-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/LUX> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 138757.218 .
+
+<https://example.org/observation/LUX-2025-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/LUX> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.925 .
+
+<https://example.org/observation/LUX-2025-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/LUX> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 148246.975 .
+
+<https://example.org/observation/LVA-2019-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/LVA> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.88 .
+
+<https://example.org/observation/LVA-2019-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/LVA> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 17241.515 .
+
+<https://example.org/observation/LVA-2020-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/LVA> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.879 .
+
+<https://example.org/observation/LVA-2020-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/LVA> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 17483.696 .
+
+<https://example.org/observation/LVA-2021-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/LVA> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.871 .
+
+<https://example.org/observation/LVA-2021-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/LVA> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 20181.834 .
+
+<https://example.org/observation/LVA-2022-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/LVA> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.881 .
+
+<https://example.org/observation/LVA-2022-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/LVA> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 20276.131 .
+
+<https://example.org/observation/LVA-2023-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/LVA> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.889 .
+
+<https://example.org/observation/LVA-2023-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/LVA> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 22578.625 .
+
+<https://example.org/observation/LVA-2024-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/LVA> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.891 .
+
+<https://example.org/observation/LVA-2024-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/LVA> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 23415.635 .
+
+<https://example.org/observation/LVA-2025-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/LVA> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.894 .
+
+<https://example.org/observation/LVA-2025-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/LVA> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 26116.424 .
+
+<https://example.org/observation/NLD-2019-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/NLD> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.95 .
+
+<https://example.org/observation/NLD-2019-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/NLD> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 53755.165 .
+
+<https://example.org/observation/NLD-2020-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/NLD> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.945 .
+
+<https://example.org/observation/NLD-2020-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/NLD> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 53529.218 .
+
+<https://example.org/observation/NLD-2021-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/NLD> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.951 .
+
+<https://example.org/observation/NLD-2021-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/NLD> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 60380.434 .
+
+<https://example.org/observation/NLD-2022-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/NLD> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.953 .
+
+<https://example.org/observation/NLD-2022-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/NLD> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 59540.881 .
+
+<https://example.org/observation/NLD-2023-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/NLD> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.955 .
+
+<https://example.org/observation/NLD-2023-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/NLD> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 63768.728 .
+
+<https://example.org/observation/NLD-2024-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/NLD> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.956 .
+
+<https://example.org/observation/NLD-2024-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/NLD> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 67255.611 .
+
+<https://example.org/observation/NLD-2025-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/NLD> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.958 .
+
+<https://example.org/observation/NLD-2025-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/NLD> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 73264.389 .
+
+<https://example.org/observation/NOR-2019-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/NOR> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.967 .
+
+<https://example.org/observation/NOR-2019-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/NOR> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 79197.652 .
+
+<https://example.org/observation/NOR-2020-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/NOR> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.969 .
+
+<https://example.org/observation/NOR-2020-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/NOR> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 70990.273 .
+
+<https://example.org/observation/NOR-2021-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/NOR> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.969 .
+
+<https://example.org/observation/NOR-2021-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/NOR> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 96320.63 .
+
+<https://example.org/observation/NOR-2022-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/NOR> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.967 .
+
+<https://example.org/observation/NOR-2022-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/NOR> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 112747.923 .
+
+<https://example.org/observation/NOR-2023-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/NOR> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.97 .
+
+<https://example.org/observation/NOR-2023-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/NOR> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 90754.513 .
+
+<https://example.org/observation/NOR-2024-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/NOR> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.971 .
+
+<https://example.org/observation/NOR-2024-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/NOR> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 89683.506 .
+
+<https://example.org/observation/NOR-2025-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/NOR> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.972 .
+
+<https://example.org/observation/NOR-2025-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/NOR> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 94360.068 .
+
+<https://example.org/observation/POL-2019-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/POL> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.887 .
+
+<https://example.org/observation/POL-2019-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/POL> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 15869.042 .
+
+<https://example.org/observation/POL-2020-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/POL> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.88 .
+
+<https://example.org/observation/POL-2020-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/POL> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 15963.102 .
+
+<https://example.org/observation/POL-2021-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/POL> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.884 .
+
+<https://example.org/observation/POL-2021-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/POL> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 18591.612 .
+
+<https://example.org/observation/POL-2022-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/POL> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.902 .
+
+<https://example.org/observation/POL-2022-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/POL> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 18859.803 .
+
+<https://example.org/observation/POL-2023-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/POL> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.906 .
+
+<https://example.org/observation/POL-2023-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/POL> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 22119.079 .
+
+<https://example.org/observation/POL-2024-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/POL> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.911 .
+
+<https://example.org/observation/POL-2024-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/POL> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 25167.729 .
+
+<https://example.org/observation/POL-2025-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/POL> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.916 .
+
+<https://example.org/observation/POL-2025-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/POL> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 28510.152 .
+
+<https://example.org/observation/PRT-2019-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/PRT> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.872 .
+
+<https://example.org/observation/PRT-2019-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/PRT> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 23192.2 .
+
+<https://example.org/observation/PRT-2020-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/PRT> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.87 .
+
+<https://example.org/observation/PRT-2020-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/PRT> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 22093.25 .
+
+<https://example.org/observation/PRT-2021-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/PRT> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.876 .
+
+<https://example.org/observation/PRT-2021-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/PRT> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 24618.881 .
+
+<https://example.org/observation/PRT-2022-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/PRT> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.883 .
+
+<https://example.org/observation/PRT-2022-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/PRT> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 24558.61 .
+
+<https://example.org/observation/PRT-2023-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/PRT> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.89 .
+
+<https://example.org/observation/PRT-2023-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/PRT> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 27642.598 .
+
+<https://example.org/observation/PRT-2024-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/PRT> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.895 .
+
+<https://example.org/observation/PRT-2024-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/PRT> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 29319.477 .
+
+<https://example.org/observation/PRT-2025-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/PRT> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.899 .
+
+<https://example.org/observation/PRT-2025-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/PRT> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 32064.071 .
+
+<https://example.org/observation/ROU-2019-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/ROU> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.838 .
+
+<https://example.org/observation/ROU-2019-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/ROU> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 12879.871 .
+
+<https://example.org/observation/ROU-2020-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/ROU> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.832 .
+
+<https://example.org/observation/ROU-2020-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/ROU> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 12983.757 .
+
+<https://example.org/observation/ROU-2021-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/ROU> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.829 .
+
+<https://example.org/observation/ROU-2021-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/ROU> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 14856.806 .
+
+<https://example.org/observation/ROU-2022-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/ROU> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.84 .
+
+<https://example.org/observation/ROU-2022-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/ROU> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 15537.961 .
+
+<https://example.org/observation/ROU-2023-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/ROU> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.845 .
+
+<https://example.org/observation/ROU-2023-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/ROU> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 18253.716 .
+
+<https://example.org/observation/ROU-2024-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/ROU> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.847 .
+
+<https://example.org/observation/ROU-2024-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/ROU> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 20199.153 .
+
+<https://example.org/observation/ROU-2025-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/ROU> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.849 .
+
+<https://example.org/observation/ROU-2025-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/ROU> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 22542.951 .
+
+<https://example.org/observation/RUS-2019-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/RUS> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.847 .
+
+<https://example.org/observation/RUS-2019-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/RUS> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 11572.297 .
+
+<https://example.org/observation/RUS-2020-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/RUS> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.818 .
+
+<https://example.org/observation/RUS-2020-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/RUS> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 10166.732 .
+
+<https://example.org/observation/RUS-2021-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/RUS> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.813 .
+
+<https://example.org/observation/RUS-2021-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/RUS> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 12540.967 .
+
+<https://example.org/observation/RUS-2022-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/RUS> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.826 .
+
+<https://example.org/observation/RUS-2022-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/RUS> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 15774.227 .
+
+<https://example.org/observation/RUS-2023-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/RUS> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.832 .
+
+<https://example.org/observation/RUS-2023-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/RUS> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 13989.783 .
+
+<https://example.org/observation/RUS-2024-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/RUS> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.828 .
+
+<https://example.org/observation/RUS-2024-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/RUS> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 15093.504 .
+
+<https://example.org/observation/RUS-2025-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/RUS> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.825 .
+
+<https://example.org/observation/RUS-2025-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/RUS> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 17863.622 .
+
+<https://example.org/observation/SRB-2019-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/SRB> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.817 .
+
+<https://example.org/observation/SRB-2019-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/SRB> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 7755.633 .
+
+<https://example.org/observation/SRB-2020-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/SRB> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.809 .
+
+<https://example.org/observation/SRB-2020-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/SRB> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 8098.71 .
+
+<https://example.org/observation/SRB-2021-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/SRB> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.807 .
+
+<https://example.org/observation/SRB-2021-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/SRB> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 9632.308 .
+
+<https://example.org/observation/SRB-2022-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/SRB> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.826 .
+
+<https://example.org/observation/SRB-2022-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/SRB> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 10024.819 .
+
+<https://example.org/observation/SRB-2023-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/SRB> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.833 .
+
+<https://example.org/observation/SRB-2023-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/SRB> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 12281.708 .
+
+<https://example.org/observation/SRB-2024-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/SRB> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.837 .
+
+<https://example.org/observation/SRB-2024-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/SRB> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 13677.78 .
+
+<https://example.org/observation/SRB-2025-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/SRB> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.841 .
+
+<https://example.org/observation/SRB-2025-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/SRB> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 15283.926 .
+
+<https://example.org/observation/SVK-2019-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/SVK> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.871 .
+
+<https://example.org/observation/SVK-2019-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/SVK> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 19421.472 .
+
+<https://example.org/observation/SVK-2020-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/SVK> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.867 .
+
+<https://example.org/observation/SVK-2020-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/SVK> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 19723.139 .
+
+<https://example.org/observation/SVK-2021-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/SVK> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.859 .
+
+<https://example.org/observation/SVK-2021-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/SVK> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 22087.226 .
+
+<https://example.org/observation/SVK-2022-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/SVK> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.873 .
+
+<https://example.org/observation/SVK-2022-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/SVK> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 21322.934 .
+
+<https://example.org/observation/SVK-2023-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/SVK> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.88 .
+
+<https://example.org/observation/SVK-2023-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/SVK> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 24612.667 .
+
+<https://example.org/observation/SVK-2024-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/SVK> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.882 .
+
+<https://example.org/observation/SVK-2024-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/SVK> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 25972.304 .
+
+<https://example.org/observation/SVK-2025-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/SVK> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.885 .
+
+<https://example.org/observation/SVK-2025-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/SVK> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 28497.802 .
+
+<https://example.org/observation/SVN-2019-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/SVN> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.923 .
+
+<https://example.org/observation/SVN-2019-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/SVN> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 25909.753 .
+
+<https://example.org/observation/SVN-2020-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/SVN> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.918 .
+
+<https://example.org/observation/SVN-2020-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/SVN> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 25451.13 .
+
+<https://example.org/observation/SVN-2021-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/SVN> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.924 .
+
+<https://example.org/observation/SVN-2021-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/SVN> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 29199.755 .
+
+<https://example.org/observation/SVN-2022-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/SVN> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.926 .
+
+<https://example.org/observation/SVN-2022-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/SVN> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 28458.502 .
+
+<https://example.org/observation/SVN-2023-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/SVN> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.931 .
+
+<https://example.org/observation/SVN-2023-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/SVN> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 32758.886 .
+
+<https://example.org/observation/SVN-2024-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/SVN> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.933 .
+
+<https://example.org/observation/SVN-2024-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/SVN> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 34376.843 .
+
+<https://example.org/observation/SVN-2025-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/SVN> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.935 .
+
+<https://example.org/observation/SVN-2025-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/SVN> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 37720.204 .
+
+<https://example.org/observation/SWE-2019-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/SWE> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.955 .
+
+<https://example.org/observation/SWE-2019-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/SWE> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 51405.427 .
+
+<https://example.org/observation/SWE-2020-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/SWE> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.951 .
+
+<https://example.org/observation/SWE-2020-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/SWE> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 52437.634 .
+
+<https://example.org/observation/SWE-2021-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/SWE> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.958 .
+
+<https://example.org/observation/SWE-2021-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/SWE> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 60435.671 .
+
+<https://example.org/observation/SWE-2022-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/SWE> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.959 .
+
+<https://example.org/observation/SWE-2022-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/SWE> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 54656.482 .
+
+<https://example.org/observation/SWE-2023-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/SWE> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.959 .
+
+<https://example.org/observation/SWE-2023-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/SWE> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 54871.777 .
+
+<https://example.org/observation/SWE-2024-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/SWE> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.96 .
+
+<https://example.org/observation/SWE-2024-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/SWE> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 57585.197 .
+
+<https://example.org/observation/SWE-2025-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/SWE> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.961 .
+
+<https://example.org/observation/SWE-2025-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/SWE> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 63368.199 .
+
+<https://example.org/observation/UKR-2019-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/UKR> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.789 .
+
+<https://example.org/observation/UKR-2019-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/UKR> ;
+    schema:observationDate "2019"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 3687.341 .
+
+<https://example.org/observation/UKR-2020-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/UKR> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.783 .
+
+<https://example.org/observation/UKR-2020-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/UKR> ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 3781.329 .
+
+<https://example.org/observation/UKR-2021-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/UKR> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.772 .
+
+<https://example.org/observation/UKR-2021-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/UKR> ;
+    schema:observationDate "2021"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 4872.611 .
+
+<https://example.org/observation/UKR-2022-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/UKR> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.772 .
+
+<https://example.org/observation/UKR-2022-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/UKR> ;
+    schema:observationDate "2022"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 4695.006 .
+
+<https://example.org/observation/UKR-2023-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/UKR> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.779 .
+
+<https://example.org/observation/UKR-2023-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/UKR> ;
+    schema:observationDate "2023"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 5321.713 .
+
+<https://example.org/observation/UKR-2024-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/UKR> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.777 .
+
+<https://example.org/observation/UKR-2024-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/UKR> ;
+    schema:observationDate "2024"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 5712.506 .
+
+<https://example.org/observation/UKR-2025-hdi> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/hdi> ;
+    schema:observationAbout <https://example.org/country/UKR> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q38994 ;
+    schema:value 0.774 .
+
+<https://example.org/observation/UKR-2025-pib> a schema:Observation ;
+    schema:measurementQualifier <https://example.org/measure/pib> ;
+    schema:observationAbout <https://example.org/country/UKR> ;
+    schema:observationDate "2025"^^xsd:gYear ;
+    schema:sameAs wd:Q12638 ;
+    schema:value 6518.932 .
+
+<https://example.org/country/AUT> a schema:Country ;
+    schema:identifier "AUT" ;
+    schema:sameAs wd:Q40 .
+
+<https://example.org/country/BEL> a schema:Country ;
+    schema:identifier "BEL" ;
+    schema:sameAs wd:Q31 .
+
+<https://example.org/country/BGR> a schema:Country ;
+    schema:identifier "BGR" ;
+    schema:sameAs wd:Q219 .
+
+<https://example.org/country/CHE> a schema:Country ;
+    schema:identifier "CHE" ;
+    schema:sameAs wd:Q39 .
+
+<https://example.org/country/CZE> a schema:Country ;
+    schema:identifier "CZE" ;
+    schema:sameAs wd:Q213 .
+
+<https://example.org/country/DEU> a schema:Country ;
+    schema:identifier "DEU" ;
+    schema:sameAs wd:Q183 .
+
+<https://example.org/country/DNK> a schema:Country ;
+    schema:identifier "DNK" ;
+    schema:sameAs wd:Q35 .
+
+<https://example.org/country/EST> a schema:Country ;
+    schema:identifier "EST" ;
+    schema:sameAs wd:Q191 .
+
+<https://example.org/country/FIN> a schema:Country ;
+    schema:identifier "FIN" ;
+    schema:sameAs wd:Q33 .
+
+<https://example.org/country/FRA> a schema:Country ;
+    schema:identifier "FRA" ;
+    schema:sameAs wd:Q142 .
+
+<https://example.org/country/GBR> a schema:Country ;
+    schema:identifier "GBR" ;
+    schema:sameAs wd:Q145 .
+
+<https://example.org/country/GEO> a schema:Country ;
+    schema:identifier "GEO" ;
+    schema:sameAs wd:Q230 .
+
+<https://example.org/country/GRC> a schema:Country ;
+    schema:identifier "GRC" ;
+    schema:sameAs wd:Q41 .
+
+<https://example.org/country/HRV> a schema:Country ;
+    schema:identifier "HRV" ;
+    schema:sameAs wd:Q224 .
+
+<https://example.org/country/HUN> a schema:Country ;
+    schema:identifier "HUN" ;
+    schema:sameAs wd:Q28 .
+
+<https://example.org/country/IRL> a schema:Country ;
+    schema:identifier "IRL" ;
+    schema:sameAs wd:Q27 .
+
+<https://example.org/country/ISL> a schema:Country ;
+    schema:identifier "ISL" ;
+    schema:sameAs wd:Q189 .
+
+<https://example.org/country/ITA> a schema:Country ;
+    schema:identifier "ITA" ;
+    schema:sameAs wd:Q38 .
+
+<https://example.org/country/LTU> a schema:Country ;
+    schema:identifier "LTU" ;
+    schema:sameAs wd:Q37 .
+
+<https://example.org/country/LUX> a schema:Country ;
+    schema:identifier "LUX" ;
+    schema:sameAs wd:Q32 .
+
+<https://example.org/country/LVA> a schema:Country ;
+    schema:identifier "LVA" ;
+    schema:sameAs wd:Q211 .
+
+<https://example.org/country/NLD> a schema:Country ;
+    schema:identifier "NLD" ;
+    schema:sameAs wd:Q55 .
+
+<https://example.org/country/NOR> a schema:Country ;
+    schema:identifier "NOR" ;
+    schema:sameAs wd:Q20 .
+
+<https://example.org/country/POL> a schema:Country ;
+    schema:identifier "POL" ;
+    schema:sameAs wd:Q36 .
+
+<https://example.org/country/PRT> a schema:Country ;
+    schema:identifier "PRT" ;
+    schema:sameAs wd:Q45 .
+
+<https://example.org/country/ROU> a schema:Country ;
+    schema:identifier "ROU" ;
+    schema:sameAs wd:Q218 .
+
+<https://example.org/country/RUS> a schema:Country ;
+    schema:identifier "RUS" ;
+    schema:sameAs wd:Q159 .
+
+<https://example.org/country/SRB> a schema:Country ;
+    schema:identifier "SRB" ;
+    schema:sameAs wd:Q403 .
+
+<https://example.org/country/SVK> a schema:Country ;
+    schema:identifier "SVK" ;
+    schema:sameAs wd:Q214 .
+
+<https://example.org/country/SVN> a schema:Country ;
+    schema:identifier "SVN" ;
+    schema:sameAs wd:Q215 .
+
+<https://example.org/country/SWE> a schema:Country ;
+    schema:identifier "SWE" ;
+    schema:sameAs wd:Q34 .
+
+<https://example.org/country/UKR> a schema:Country ;
+    schema:identifier "UKR" ;
+    schema:sameAs wd:Q212 .
+
+<https://example.org/measure/hdi> a schema:Enumeration ;
+    schema:identifier "hdi" .
+
+<https://example.org/measure/pib> a schema:Enumeration ;
+    schema:identifier "pib" .
+
