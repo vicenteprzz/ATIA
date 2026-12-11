@@ -40,6 +40,7 @@ El diseño lógico está en `diseno/` y el script de creación de tablas en `etl
 ```
 diseno/            Diagrama del diseño lógico (draw.io y PNG)
 etl/               Transformaciones (.ktr), job (.kjb), script SQL y datos brutos y limpios
+presentacion/      Presentación de la defensa (PDF y PowerPoint)
 rdf/               Scripts de Python que generan las tripletas, CSV de entrada y
                    tripletas en Turtle con vocabulario schema.org
 visualizaciones/   Script de Python y gráficas generadas
